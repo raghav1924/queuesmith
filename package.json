@@ -1,0 +1,35 @@
+{
+  "name": "queuesmith",
+  "version": "1.0.0",
+  "description": "Developer-first Background Job Queue Linter, Dead-Letter Queue & Poison-Pill Simulator with Embedded Bento Grid Studio",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "queuesmith": "bin/queuesmith.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "studio": "npm run build && node dist/cli.js studio"
+  },
+  "keywords": [
+    "queue",
+    "bullmq",
+    "sqs",
+    "dlq",
+    "poison-pill",
+    "distributed-systems",
+    "typescript",
+    "devtools"
+  ],
+  "author": "Jatin Sharma <raghavjatin245@gmail.com> (https://jatinsh.netlify.app/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
